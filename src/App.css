@@ -10,3 +10,33 @@
   align-items: center;
   gap: 2rem;
 }
+
+button {
+  background-color: #646cff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background-color: #535bf2;
+}
+
+button:disabled {
+  background-color: #555;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #ff4a4a;
+  background-color: rgba(255, 74, 74, 0.1);
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ff4a4a;
+  max-width: 300px;
+}

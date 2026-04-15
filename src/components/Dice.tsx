@@ -1,4 +1,3 @@
-import React from 'react';
 import './Dice.css';
 
 interface DiceProps {
