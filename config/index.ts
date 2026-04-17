@@ -9,6 +9,9 @@ const config = {
   },
   sourceRoot: 'src',
   outputRoot: 'dist',
+  logger: {
+    quiet: true
+  },
   plugins: ['@tarojs/plugin-framework-react'],
   framework: 'react',
   compiler: 'webpack5',
