@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "npm run dev:h5",
     "dev:weapp": "taro build --type weapp --watch",
     "dev:h5": "taro build --type h5 --watch",
-    "build": "tsc -b && vite build",
+    "build": "npm run build:h5",
     "build:weapp": "taro build --type weapp",
     "build:h5": "taro build --type h5",
     "lint": "eslint .",
