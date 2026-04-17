@@ -1,0 +1,41 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40rpx;
+  padding: 40rpx;
+  text-align: center;
+}
+
+.title {
+  font-size: 48rpx;
+  font-weight: bold;
+  margin-top: 40rpx;
+}
+
+.description {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 20rpx;
+  padding: 0 40rpx;
+}
+
+.roll-button {
+  background-color: #646cff;
+  color: white;
+  border: none;
+  padding: 20rpx 40rpx;
+  font-size: 32rpx;
+  border-radius: 16rpx;
+  width: 80%;
+  margin-top: 40rpx;
+}
+
+.roll-button:active {
+  background-color: #535bf2;
+}
+
+.roll-button[disabled] {
+  background-color: #555;
+  color: #888;
+}

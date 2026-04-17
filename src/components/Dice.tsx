@@ -1,3 +1,4 @@
+import { View } from '@tarojs/components';
 import './Dice.css';
 
 interface DiceProps {
@@ -11,10 +12,10 @@ export function Dice({ value, isRolling }: DiceProps) {
   const dots = Array.from({ length: displayValue });
 
   return (
-    <div className={`dice-container dice-${displayValue} ${isRolling ? 'rolling' : ''}`}>
+    <View className={`dice-container dice-${displayValue} ${isRolling ? 'rolling' : ''}`}>
       {dots.map((_, i) => (
-        <div key={i} className="dot"></div>
+        <View key={i} className="dot"></View>
       ))}
-    </div>
+    </View>
   );
 }
