@@ -2,7 +2,6 @@
   "name": "qdice",
   "private": true,
   "version": "0.0.0",
-  "type": "module",
   "scripts": {
     "dev": "npm run dev:h5",
     "dev:weapp": "taro build --type weapp --watch",
